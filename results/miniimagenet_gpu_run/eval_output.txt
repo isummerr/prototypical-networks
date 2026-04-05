@@ -1,0 +1,3 @@
+Evaluating 5-way, 1-shot with 15 query examples/class over 1000 episodes
+test loss: 1.398841 +/- 0.010427
+test acc: 0.411240 +/- 0.006460

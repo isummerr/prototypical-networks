@@ -1,0 +1,18 @@
+{
+  "trace_segments": 2,
+  "plotted_segment_length": 100,
+  "curve_plot": "results/miniimagenet_gpu_run/report/training_curves.png",
+  "tsne_plot": "results/miniimagenet_gpu_run/report/tsne_embeddings.png",
+  "tsne_classes": [
+    "n01532829",
+    "n01558993",
+    "n01704323",
+    "n01749939",
+    "n01770081",
+    "n01843383",
+    "n01855672",
+    "n01910747",
+    "n01930112",
+    "n01981276"
+  ]
+}
