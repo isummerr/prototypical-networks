@@ -12,7 +12,7 @@ import protonets.utils.model as model_utils
 
 def main(opt):
     # load model
-    model = torch.load(opt['model.model_path'])
+    model = torch.load(opt['model.model_path'], weights_only=False)
     model.eval()
 
     # load opts

@@ -1,4 +1,8 @@
 import argparse
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../..")))
 
 from train import main
 
@@ -8,6 +12,8 @@ parser = argparse.ArgumentParser(description='Train prototypical networks')
 default_dataset = 'omniglot'
 parser.add_argument('--data.dataset', type=str, default=default_dataset, metavar='DS',
                     help="data set name (default: {:s})".format(default_dataset))
+parser.add_argument('--data.miniimagenet_root', type=str, default='data/miniImagenet/images', metavar='MIROOT',
+                    help="root dir for miniImageNet split folders train/validation/test (default: data/miniImagenet/images)")
 default_split = 'vinyals'
 parser.add_argument('--data.split', type=str, default=default_split, metavar='SP',
                     help="split name (default: {:s})".format(default_split))
